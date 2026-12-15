@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos (se descargan de Kaggle y se generan al correr el pipeline)
+data/
