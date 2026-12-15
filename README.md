@@ -30,7 +30,7 @@ pip install pandas pyarrow
 
 ## Datos
 
-El dataset no está en el repositorio. Descargarlo de Kaggle: [(https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data?resource=download)]
+El dataset no está en el repositorio. Descargarlo de Kaggle: [https://www.kaggle.com/datasets/carrie1/ecommerce-data]
 
 Guardar el archivo como `data/raw/data.csv`.
 
